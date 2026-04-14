@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wellness Gym - The Wellness Club</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>The Wellness Club</h1>
+        <p>Local wellness gym for stronger bodies.</p>
+      </div>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#plans">Plans</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="mobile-menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text container">
+        <span>Wellness, coaching, and fitness for every student.</span>
+        <h2>Healthy body, active mind, confident life.</h2>
+        <p>Join our local gym and get personalized diet plans, expert PT support, cardio training, and membership options designed for your lifestyle.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plans">See Membership</a>
+          <a class="btn btn-secondary" href="#contact">Book a Visit</a>
+        </div>
+      </div>
+      <div class="hero-images">
+        <img src="images/hero1.jpg" alt="Gym equipment and cardio zone">
+        <img src="images/hero2.jpg" alt="Gym interior and workout environment">
+        <img src="images/hero3.jpg" alt="Exercise machine and gym floor">
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container section-grid">
+        <div>
+          <h2>About FitLife Studio</h2>
+          <p>FitLife Studio is a neighborhood gym offering guided workouts, nutrition support, and a friendly community. This website is built for a small business in the area that wants to attract local students and professionals.</p>
+          <ul class="about-list">
+            <li>Simple booking and contact support</li>
+            <li>Personal training and diet coaching</li>
+            <li>Cardio and membership options</li>
+          </ul>
+        </div>
+        <aside class="about-card">
+          <div class="about-images">
+            <img src="images/about1.jpg" alt="Gym signboard and entrance">
+            <img src="images/about2.jpg" alt="Gym workout area with equipment">
+            <img src="images/about3.jpg" alt="Cardio machines and gym floor">
+          </div>
+          <div class="about-card-text">
+            <h3>Why choose us?</h3>
+            <p>We keep the design clean and responsive so visitors can learn about services quickly on phones or laptops.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container section-title">
+        <h2>Services</h2>
+        <p>Focused training, smart nutrition, and gym plans in one place.</p>
+      </div>
+      <div class="service-grid container">
+        <article class="service-card">
+          <h3>Specialized Diet Plan</h3>
+          <p>Personalized meal suggestions built to support weight loss, muscle gain, and everyday energy.</p>
+        </article>
+        <article class="service-card">
+          <h3>Personal Training</h3>
+          <p>One-on-one coaching from trained instructors who help you train safely and stay motivated.</p>
+        </article>
+        <article class="service-card">
+          <h3>Cardio Section</h3>
+          <p>Dedicated cardio workouts with treadmills, bikes, and group sessions for endurance and stamina.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="plans" id="plans">
+      <div class="container section-title">
+        <h2>Membership Plans</h2>
+        <p>Choose the plan that matches how you want to train.</p>
+      </div>
+      <div class="plan-grid container">
+        <article class="plan-card">
+          <h3>Basic</h3>
+          <p>Monthly gym access, cardio area, and locker room.</p>
+          <strong>₹999 / month</strong>
+          <ul>
+            <li>Gym equipment access</li>
+            <li>Group warm-up sessions</li>
+            <li>Free hydration station</li>
+          </ul>
+          <a class="btn btn-outline" href="#contact">Join Basic</a>
+        </article>
+        <article class="plan-card recommended">
+          <h3>Standard</h3>
+          <p>Includes diet guidance, two PT sessions, and cardio support.</p>
+          <strong>₹1799 / month</strong>
+          <ul>
+            <li>Custom diet plan</li>
+            <li>2 sessions with PT</li>
+            <li>Cardio coaching</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Join Standard</a>
+        </article>
+        <article class="plan-card">
+          <h3>Premium</h3>
+          <p>Full support with weekly progress checks and nutrition monitoring.</p>
+          <strong>₹2599 / month</strong>
+          <ul>
+            <li>Unlimited PT guidance</li>
+            <li>Daily diet tracking</li>
+            <li>Cardio and strength sessions</li>
+          </ul>
+          <a class="btn btn-outline" href="#contact">Join Premium</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container section-grid contact-grid">
+        <div>
+          <h2>Contact FitLife Studio</h2>
+          <p>Send a message or visit for a free gym tour. We help students and local residents find the right fitness plan.</p>
+          <div class="contact-details">
+            <p><strong>Address:</strong> 56 Wellness Road, Local Market</p>
+            <p><strong>Map:</strong> <a href="https://maps.app.goo.gl/mJbkMZiAsZHZuwiU9" target="_blank" rel="noreferrer">Open location in Google Maps</a></p>
+            <p><strong>Phone:</strong> 9253555626</p>
+            <p><strong>Email:</strong> fitlife.studio@example.com</p>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us what you need"></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>FitLife Studio © 2026 | Simple wellness website for a local gym.</p>
+      <p>Made as a student project with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
